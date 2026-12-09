@@ -1,0 +1,46 @@
+blog/2026-12-11-glm53-mxfp4-h200.md
+  s_95998ef8411d9e::t_4c57a1787664aa 1-393
+public/images/blog/2026-12-11-glm53-mxfp4-h200/draft_window_capacity_comparison.svg
+  s_2ef3693b5bef4b::t_9bdf386547f5b7 1-35
+public/images/blog/2026-12-11-glm53-mxfp4-h200/draft_window_ring_mechanism.svg
+  s_2ef3693b5bef4b::t_5220b75fa24a06 1-123
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_blog_memory_kv.svg
+  s_2ef3693b5bef4b::t_787c9c033be56b 1-533
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_blog_prefill_progression.svg
+  s_2ef3693b5bef4b::t_6ab0775d8b2b0a 1-187
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_kda_transport_blog.svg
+  s_2ef3693b5bef4b::t_0cbd3a87524704 1-61
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_megamoe_blog.svg
+  s_2ef3693b5bef4b::t_79b968c696b805 1-69
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_tp4_dpa4_blog.svg
+  s_2ef3693b5bef4b::t_66d8c77f8f08ef 1-150
+public/images/blog/2026-12-11-glm53-mxfp4-h200/static_eplb_flow.svg
+  s_2ef3693b5bef4b::t_5ff3eb21a23a43 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fce33397483cbef4ee5dc6a741d47922826334fb",
+  "prompts": {},
+  "sessions": {
+    "s_2ef3693b5bef4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24983-da2b-7df3-bbb7-361a2ddfde20",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    },
+    "s_95998ef8411d9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259f0-d35f-7770-8227-5425dfe641c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_4c57a1787664aa": 30
+  }
+}
