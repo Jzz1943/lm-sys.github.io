@@ -1,0 +1,109 @@
+blog/2026-12-08-glm53-mxfp4-h200.md
+  s_95998ef8411d9e::t_431ef5793af13e 180-191,194-196
+  s_95998ef8411d9e::t_c653c0ccd5d420 192
+  s_95998ef8411d9e::t_c642dff0a39339 198-202,204-219,222-244,246-300,302-378
+  s_2ef3693b5bef4b::t_d063a7eb5616b1 393
+  s_2ef3693b5bef4b::t_767fc6e11271ee 3
+  s_95998ef8411d9e::t_51fa8f29211b19 110
+  s_95998ef8411d9e::t_e7eca4757bd214 9-11,245
+  s_2ef3693b5bef4b::t_c8389b62c66628 5
+  s_95998ef8411d9e::t_2596dc23b43fde 154
+  s_95998ef8411d9e::t_40ba4151aa48ce 160,383
+  s_95998ef8411d9e::t_e2518527bfee4c 203,220-221,301
+  s_95998ef8411d9e::t_fe362e4d8ad7a7 385-390
+  s_95998ef8411d9e::t_0172f48c047779 176
+  s_2ef3693b5bef4b::t_d4e176aaf9a335 41,85,118
+  s_95998ef8411d9e::t_2e1f200bd2f556 391
+  s_95998ef8411d9e::t_0a7c027537817b 178
+  s_2ef3693b5bef4b::t_a63036321d3e7d 2
+  s_2ef3693b5bef4b::t_561dec1118ac11 43-44,392
+  s_95998ef8411d9e::t_bdca205471f590 156
+  s_2ef3693b5bef4b::t_163d30a7695bb9 1
+  s_2ef3693b5bef4b::t_7dd3c2d4857e14 4
+  s_2ef3693b5bef4b::t_e67f9331aa64ad 42
+  s_2ef3693b5bef4b::t_7ce03a8ffd7179 45-47,82-84
+  s_95998ef8411d9e::t_f375cc88c55285 155
+  s_95998ef8411d9e::t_f23a96517d0d77 157-159
+  s_95998ef8411d9e::t_7d99173576b3a6 161-163,173-175
+  s_95998ef8411d9e::t_1326180ee4d95a 177
+  s_95998ef8411d9e::t_be5f70485e4716 179
+  s_95998ef8411d9e::t_fe0652597920fe 193
+  s_95998ef8411d9e::t_4096f15bf3d505 197
+  s_95998ef8411d9e::t_c1c7bc1e459fb0 379-382
+  s_95998ef8411d9e::t_83f758f00b501f 384
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_blog_decode_progression.svg
+  s_95998ef8411d9e::t_71a0075a9f081b 115
+  s_95998ef8411d9e::t_f0b31aa718f93a 1-114,116-184
+public/images/blog/2026-12-08-glm53-mxfp4-h200/cover.svg
+  s_2ef3693b5bef4b::t_a63036321d3e7d 3-167
+  s_2ef3693b5bef4b::t_dfb9d763856cc8 1-2
+public/images/blog/2026-12-08-glm53-mxfp4-h200/draft_window_capacity_comparison.svg
+  s_2ef3693b5bef4b::t_98d65d30ca95a6 1-35
+public/images/blog/2026-12-08-glm53-mxfp4-h200/draft_window_ring_mechanism.svg
+  s_2ef3693b5bef4b::t_7cfeae319030ba 1-123
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_blog_memory_kv.svg
+  s_2ef3693b5bef4b::t_539879149e9471 1-533
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_blog_prefill_progression.svg
+  s_2ef3693b5bef4b::t_59e83eb51b92d8 1-187
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_kda_transport_blog.svg
+  s_2ef3693b5bef4b::t_fc9fcac4a512c2 1-61
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_megamoe_blog.svg
+  s_2ef3693b5bef4b::t_5f0269750dc4a9 1-69
+public/images/blog/2026-12-08-glm53-mxfp4-h200/mxfp4_tp4_dpa4_blog.svg
+  s_2ef3693b5bef4b::t_19c434a3e1e5d8 1-150
+public/images/blog/2026-12-08-glm53-mxfp4-h200/static_eplb_flow.svg
+  s_2ef3693b5bef4b::t_6232fe2db0d764 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1876b80bcfa21bcf29d1ba4d4ba69611c2fa3ae9",
+  "prompts": {},
+  "sessions": {
+    "s_2ef3693b5bef4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24983-da2b-7df3-bbb7-361a2ddfde20",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    },
+    "s_95998ef8411d9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259f0-d35f-7770-8227-5425dfe641c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "千澜 <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0172f48c047779": 13,
+    "t_0a7c027537817b": 17,
+    "t_12c1a5e990cde8": 225,
+    "t_2596dc23b43fde": 3,
+    "t_2e1f200bd2f556": 20,
+    "t_40ba4151aa48ce": 25,
+    "t_431ef5793af13e": 9,
+    "t_51fa8f29211b19": 2,
+    "t_561dec1118ac11": 205,
+    "t_635ac8cc60b4e1": 209,
+    "t_63747a7ad9131d": 15,
+    "t_71a0075a9f081b": 27,
+    "t_767fc6e11271ee": 193,
+    "t_a63036321d3e7d": 219,
+    "t_bdca205471f590": 5,
+    "t_c642dff0a39339": 6,
+    "t_c653c0ccd5d420": 9,
+    "t_c8389b62c66628": 212,
+    "t_d063a7eb5616b1": 186,
+    "t_d3924fc4e8b7f7": 217,
+    "t_d4e176aaf9a335": 222,
+    "t_dc4e1fe5eca1a5": 11,
+    "t_e2518527bfee4c": 22,
+    "t_e3e5811b322edd": 203,
+    "t_e7eca4757bd214": 24,
+    "t_f0b31aa718f93a": 25,
+    "t_fe362e4d8ad7a7": 19
+  }
+}
