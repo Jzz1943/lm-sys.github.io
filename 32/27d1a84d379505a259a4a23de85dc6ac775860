@@ -1,0 +1,48 @@
+blog/2026-12-11-glm53-mxfp4-h200.md
+  s_95998ef8411d9e::t_589542f9534fc4 3
+  s_95998ef8411d9e::t_6fe68931f5794f 1-2
+  s_95998ef8411d9e::t_6f8f17e6d93a3f 4-6
+public/images/blog/2026-12-11-glm53-mxfp4-h200/draft_window_capacity_comparison.svg
+  s_2ef3693b5bef4b::t_9681bf28d1c3cd 1-35
+public/images/blog/2026-12-11-glm53-mxfp4-h200/draft_window_ring_mechanism.svg
+  s_2ef3693b5bef4b::t_c25f53371968e0 1-123
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_blog_memory_kv.svg
+  s_2ef3693b5bef4b::t_d9ea79c6e31a2d 1-533
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_blog_prefill_progression.svg
+  s_2ef3693b5bef4b::t_696f3794585b40 1-187
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_kda_transport_blog.svg
+  s_2ef3693b5bef4b::t_ec9eccdbf1c2a7 1-61
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_megamoe_blog.svg
+  s_2ef3693b5bef4b::t_d966c57da7c7be 1-69
+public/images/blog/2026-12-11-glm53-mxfp4-h200/mxfp4_tp4_dpa4_blog.svg
+  s_2ef3693b5bef4b::t_3e044b6f854f40 1-150
+public/images/blog/2026-12-11-glm53-mxfp4-h200/static_eplb_flow.svg
+  s_2ef3693b5bef4b::t_7a1016e056e1bd 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3227d1a84d379505a259a4a23de85dc6ac775860",
+  "prompts": {},
+  "sessions": {
+    "s_2ef3693b5bef4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24983-da2b-7df3-bbb7-361a2ddfde20",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Zhongze Jiang <jiangzhongze.jzz@ant-intl.com>"
+    },
+    "s_95998ef8411d9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259f0-d35f-7770-8227-5425dfe641c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Zhongze Jiang <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_589542f9534fc4": 44
+  }
+}
