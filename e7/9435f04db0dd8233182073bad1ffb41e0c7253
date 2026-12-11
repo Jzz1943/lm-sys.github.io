@@ -1,0 +1,26 @@
+blog/2026-12-14-glm53-mxfp4-h200.md
+  s_95998ef8411d9e::t_53253c4c8025c8 4-5,33,56-136,148,150,163,184,200,210,216,224,244,262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e79435f04db0dd8233182073bad1ffb41e0c7253",
+  "prompts": {},
+  "sessions": {
+    "s_95998ef8411d9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259f0-d35f-7770-8227-5425dfe641c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Zhongze Jiang <jiangzhongze.jzz@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1716dfbdeb75d7": 89,
+    "t_53253c4c8025c8": 102,
+    "t_8780846972424e": 100,
+    "t_acba8e22bc4f40": 89,
+    "t_e065257838bed3": 102
+  }
+}
